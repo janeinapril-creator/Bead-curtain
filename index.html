@@ -99,7 +99,22 @@
     gap: 2px;
   }
   @media (max-width: 760px) {
-    .tray-grid { grid-template-columns: repeat(8, 40px); }
+    body {
+      padding: 12px 12px 16px;
+      min-height: 0;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+    }
+    #curtainWrap {
+      height: calc(100vh - 268px);
+      height: calc(100dvh - 268px);
+      min-height: 220px;
+      margin-bottom: 6px;
+    }
+    .strand-tools { margin-bottom: 10px; }
+    .tray-panel { margin-top: 0; }
+    .tray-grid { grid-template-columns: repeat(8, minmax(0, 40px)); }
   }
   @media (max-width: 400px) {
     .tray-grid {
@@ -283,7 +298,7 @@
     <dl class="help-list">
       <div>
         <dt>꿰기<span>String</span></dt>
-        <dd>서랍 구슬 클릭<span>Click a bead in the tray</span></dd>
+        <dd>하단 구슬 클릭<span>Click a bead below</span></dd>
       </div>
       <div>
         <dt>빼기<span>Remove</span></dt>
